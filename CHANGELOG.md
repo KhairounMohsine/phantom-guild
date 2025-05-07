@@ -3,3 +3,4 @@
 - 2025-05-03: add collection config
 - 2025-05-03: add CI workflow
 - 2025-05-07: add metadata generation script
+- 2025-05-07: add batch mint support
