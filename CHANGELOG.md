@@ -8,3 +8,4 @@
 - 2025-05-23: clean up unused imports
 - 2025-05-23: reduce contract size
 - 2025-05-29: improve error handling in deploy script
+- 2025-05-29: fix royalty calculation
