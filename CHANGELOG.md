@@ -11,3 +11,4 @@
 - 2025-05-29: fix royalty calculation
 - 2025-05-31: optimize tokenURI loop
 - 2025-05-31: reduce contract size
+- 2025-06-03: improve error handling in deploy script
